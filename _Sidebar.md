@@ -1,2 +1,2 @@
-**[[OOP Wiki]]**
+**[Home]]**
 * [[Classes and Objects]]
