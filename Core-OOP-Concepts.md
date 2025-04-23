@@ -3,6 +3,7 @@ In OOP, classes and objects are foundational concepts. A class is defined as a b
 An object is an instance of a class that can store data and execute functions.
 
 Example code:
+```cpp
 #include <iostream>
 using namespace std;
 //Define class
@@ -31,11 +32,15 @@ int main(){
 
     return 0;
 }
+```
 Output:
+```
 Brand: Toyota, Year: 2022
 Brand: Ford, Year: 2020
+```
 
 Here's a simple diagram explaining how classes and objects work: 
+```txt
           +----------+
           |   Car.   |
           +----------+
@@ -52,10 +57,11 @@ Here's a simple diagram explaining how classes and objects work:
 | Toyota  |       | Ford        |
 | 2022    |       | 2020        |
 +---------+       +-------------+
+```
 
-External resources:
-C++ Classes and Objects - GeeksforGeeks
-Official C++ Documentation - Classes
+**External resources:**
+* C++ Classes and Objects - GeeksforGeeks
+* Official C++ Documentation - Classes
 
-Reference:
-E. Balagurusamy, Object-Oriented Programming with C++.
+**Reference:**
+* E. Balagurusamy, Object-Oriented Programming with C++.
