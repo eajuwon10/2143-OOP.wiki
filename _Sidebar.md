@@ -1,6 +1,6 @@
 **[[Home]]**
 * [[Core OOP Concepts]]
-* [[Classes & Objects]]
+* [[Classes and Objects]]
 * [[Encapsulation]]
 * [[Inheritance]]
 * [[Polymorphism]]
