@@ -4,6 +4,7 @@ Polymorphism is the ability of different classes to respond to the same function
 Polymorphism is considered one of the pillars of OOP alongside encapsulation and inheritance because it promotes flexibility and reusability. It lets developers write generic code that can work with objects of different types, reducing duplication and making it easier to extend systems without modifying existing code. 
 
 There are two primary types of polymorphism in OOP:
+
 Compile-time (**Static**) Polymorphism: Obtained through method overloading or operator overloading. The method that will be invoked is determined at compile time.
 
 Run-time (**Dynamic**) Polymorphism: Method overriding allows a subclass to offer a particular implementation of a method declared in its superclass. The method that will be invoked is determined at runtime.
