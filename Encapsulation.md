@@ -28,6 +28,7 @@ int main(){
 …
 }
 return 0;
+```
 
 Diagram:
 
@@ -40,3 +41,13 @@ Diagram:
 | +deposit()       |   ← public method
 | +getBalance()    |   ← public method
 +------------------+
+```
+
+**Relevant Resources:**
+* GeeksForGeeks – Encapsulation in OOP
+https://www.geeksforgeeks.org/encapsulation-in-cpp/
+* TutorialsPoint – OOP Concepts
+https://www.tutorialspoint.com/cplusplus/cpp_encapsulation.htm
+
+**Reference:**
+* “Object-Oriented Programming in C++” by Robert Lafore – Chapters on Classes and Data Hiding.
