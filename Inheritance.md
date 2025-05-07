@@ -52,6 +52,6 @@ The different types of Inheritance are:
 - Hierarchical Inheritance: Multiple subclasses inherit from one superclass.
 
 **External Resources**
-*C++ Inheritance - GeeksforGeeks
-*C++ Inheritance - TutorialsPoint
-*[YouTube Video - Inheritance in OOP](https://www.youtube.com/watch?v=8bZh5LMaSmE)
+* C++ Inheritance - GeeksforGeeks
+* C++ Inheritance - TutorialsPoint
+* [YouTube Video - Inheritance in OOP](https://www.youtube.com/watch?v=8bZh5LMaSmE)
