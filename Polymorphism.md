@@ -52,6 +52,7 @@ int main() {
 In this example, the base class Animal defines the speak function, which is then overridden by the derived classes Dog and Cat. The appropriate method is invoked at runtime based on the actual object type.
 
 **External Resources:**
+
 For further reading and tutorials on polymorphism:
 * [Polymorphism in C++ - GeeksforGeeks](https://www.geeksforgeeks.org/cpp-polymorphism/)
 * [Polymorphism in C++ - W3Schools](https://www.w3schools.com/cpp/cpp_polymorphism.asp)
